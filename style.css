@@ -1,0 +1,259 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* CUERPO */
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #F5FFFA;
+}
+
+/* ENCABEZADO */
+
+.header{
+    background-color: #004D40;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.header h1{
+    font-size: 2rem;
+}
+
+/* MENÚ */
+
+.nav{
+    background-color: #00897B;
+}
+
+.menu_container{
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    align-items: center;
+    padding: 15px;
+}
+
+.logo{
+    text-align: center;
+}
+
+.logo img{
+    width: 140px;
+    height: 140px;
+    border-radius: 10px;
+}
+
+/* ENLACES */
+
+.menu_links{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.menu_links a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu_links a:hover{
+    color: #B2DFDB;
+}
+
+/* TÍTULO DE PÁGINA */
+
+.titulo_pagina{
+    text-align: center;
+    padding: 30px;
+}
+
+.titulo_pagina h2{
+    color: #004D40;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.titulo_pagina p{
+    color: #212121;
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.contenedor{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    padding: 25px;
+}
+
+/* TARJETAS */
+
+.aside,
+.section,
+.article{
+    background-color: white;
+    border-top: 6px solid #26A69A;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+}
+
+/* TÍTULOS */
+
+.aside h2{
+    color: #004D40;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.section h2{
+    color: #00897B;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.article h2{
+    color: #26A69A;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* IMÁGENES */
+
+.aside img,
+.section img,
+.article img{
+    width: 100%;
+    height:auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: block;
+    transition: 0.4s;
+}
+
+.aside img:hover,
+.section img:hover,
+.article img:hover{
+    transform: scale(1.03);
+}
+
+/* TEXTOS */
+
+.aside p,
+.section p,
+.article p{
+    color: #212121;
+    text-align: justify;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+
+.footer{
+    background-color: #004D40;
+    color: white;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+    padding: 30px;
+    text-align: center;
+}
+
+.contacto,
+.redes_footer,
+.derechos{
+    padding: 10px;
+}
+
+.footer h2{
+    margin-bottom: 15px;
+}
+
+.footer p{
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+/* ÍCONOS (Facebook y Ubicación) */
+.icono {
+    width: 40px;   /* tamaño más pequeño */
+    height: 40px;
+    transition: 0.3s;
+    border-radius: 6px; /* opcional */
+    object-fit: cover;  /* asegura que no se deforme */
+}
+
+.icono:hover {
+    transform: scale(1.1);
+}
+
+/* TABLET */
+
+@media screen and (max-width:1024px){
+
+    .menu_container{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .menu_links{
+        flex-wrap: wrap;
+        margin-top: 15px;
+    }
+
+    .contenedor{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* CELULAR */
+
+@media screen and (max-width:768px){
+
+    .menu_links{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .contenedor{
+        grid-template-columns: 1fr;
+    }
+
+    .footer{
+        grid-template-columns: 1fr;
+    }
+
+    .logo img{
+        width: 120px;
+        height: 120px;
+    }
+
+    .header h1{
+        font-size: 1.5rem;
+    }
+
+    .titulo_pagina h2{
+        font-size: 26px;
+    }
+
+    .titulo_pagina p{
+        font-size: 16px;
+    }
+}
